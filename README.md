@@ -1,7 +1,7 @@
 LIVE RESULTS :
 
 https://www.myfxbook.com/portfolio/steady-gold-reaper/12349496
-https://www.fxblue.com/users/eminkaraguzel
+
 
 BACKTEST NOTE:
 
