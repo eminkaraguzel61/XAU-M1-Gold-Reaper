@@ -1,6 +1,6 @@
 LIVE RESULTS :
 
-https://www.myfxbook.com/portfolio/eminkaraguzel/12355036
+https://www.myfxbook.com/portfolio/gold-shield-m1/12372045
 
 
 BACKTEST NOTE:
