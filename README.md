@@ -1,6 +1,6 @@
 LIVE RESULTS :
 
-https://www.myfxbook.com/portfolio/gold-shield-m1/12372045
+https://www.myfxbook.com/portfolio/xaubtc/12378606
 
 
 BACKTEST NOTE:
