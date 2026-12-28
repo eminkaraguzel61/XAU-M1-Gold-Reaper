@@ -1,6 +1,6 @@
 LIVE RESULTS :
 
-https://www.myfxbook.com/portfolio/xaubtc/12378606
+https://www.myfxbook.com/portfolio/eminkaraguzel/12388668
 
 
 BACKTEST NOTE:
