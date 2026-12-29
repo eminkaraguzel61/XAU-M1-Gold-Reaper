@@ -1,6 +1,6 @@
 LIVE RESULTS :
 
-https://www.myfxbook.com/portfolio/eminkaraguzel/12388668
+https://www.mql5.com/tr/users/eminkaraguzel/seller
 
 
 BACKTEST NOTE:
