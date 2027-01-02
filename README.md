@@ -1,5 +1,7 @@
 LIVE RESULTS :
 
+https://www.myfxbook.com/portfolio/xaubtc/12396146
+
 https://www.mql5.com/tr/users/eminkaraguzel/seller
 
 
